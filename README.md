@@ -17,6 +17,48 @@ Things I'm reading, what they remind me of, and questions I'm still working on.
 
 <!-- Add the newest entry here. -->
 
+## When did the snow become water?
+
+`MSG #0003` · 12 DEC 2026
+
+I ran into a little problem this morning with the way I've been keeping my [Cyber Incident Reference Guide](https://github.com/recursiveduck/cyber-incident-reference-guide).
+
+I've been collecting events.
+
+What am I missing between them?
+
+I was listening to François Jullien talk about what he calls *silent transformations*. One of his examples was getting older. I can look in the mirror every morning and see pretty much the same fellow I saw yesterday. Then somebody shows me a photograph taken twenty years ago.
+
+Well, apparently a few things have happened.
+
+Jullien also talks about melting snow. I know what snow looks like. I know what water looks like. I suspect if I were keeping a chronological reference on the subject, I'd have a pretty good entry for the day it snowed and another for the day the road flooded.
+
+I'm less confident about what I'd have written down in the meantime.
+
+Earlier this morning I wrote about [Alvin Toffler and the fellow who could fix the assembly line](#who-calls-the-mechanic). I was wondering how long it took to get word to the mechanic. Now I'm wondering when we last checked to see if we still had a mechanic.
+
+Suppose an office has a procedure for doing business on paper when its computer system goes down. At one time everybody in the office did that work on paper. Over the years, a few people retire. New employees learn the software. Somebody revises the forms. The last person who remembers how to reconcile a day's worth of handwritten transactions transfers to another department.
+
+The procedure is still in the binder.
+
+Then one Tuesday morning the system goes down. I can put a date and probably a pretty accurate time on that. I'd have a much harder time answering another question.
+
+**When did that office lose the ability to work without the computer?**
+
+I thought about [Cook County going back to paper filings](https://github.com/recursiveduck/cyber-incident-reference-guide#68-cook-county-circuit-court-service-disruption). I don't know how much practice the people there had. The office with the binder is one I made up. What I'd like to read alongside the account of the outage is an account from a clerk who worked the counter that morning. What came back easily? What had to be figured out all over again? Who did everybody go looking for?
+
+This is where Toffler and Jullien seem to meet for me. A change can happen awfully fast by the calendar and still be difficult to notice from one working day to the next.
+
+Take AI. I'm curious how long it will be before I look back at something I wrote here and discover that a task I was excited to see a computer do for the first time has become something I routinely expect it to do. I'm even more curious whether I'll remember the last time I did it myself.
+
+There's a temptation, once I know the road flooded, to go back and make every warm afternoon sound like a warning. I don't want to do that, either. I'd like to know what I thought was worth writing down while there was still snow on the ground.
+
+Maybe that's as good a reason as any to keep these notes.
+
+[François Jullien, *The Silent Transformations*, Serpentine, 2015](https://www.youtube.com/watch?v=JPLofWoEf_o) · [The photograph, 4:18](https://www.youtube.com/watch?v=JPLofWoEf_o&t=258s) · [Melting snow, 7:52](https://www.youtube.com/watch?v=JPLofWoEf_o&t=472s)
+
+---
+
 ## Who calls the mechanic?
 
 `MSG #0002` · 12 DEC 2026
